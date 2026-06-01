@@ -1,0 +1,4 @@
+id,account_id,instrument_id,quantity,avg_cost,cost_basis,currency,as_of,note
+hold-aapl,acc-broker-us,ins-aapl,5,160,800,USD,2026-05-27,示例股票持仓
+hold-510300,acc-fund,ins-510300,2000,3.7,7400,CNY,2026-05-27,示例基金持仓
+hold-btc,acc-crypto,ins-btc,0.02,375000,7500,CNY,2026-05-27,示例加密货币持仓

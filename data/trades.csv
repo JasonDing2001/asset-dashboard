@@ -1,0 +1,4 @@
+id,date,instrument_id,account_id,side,quantity,price,fee,currency,note
+trade-aapl-buy,2026-01-15,ins-aapl,acc-broker-us,buy,5,160,1,USD,示例买入
+trade-510300-buy,2026-02-10,ins-510300,acc-fund,buy,2000,3.7,0,CNY,示例买入
+trade-btc-buy,2026-03-01,ins-btc,acc-crypto,buy,0.02,375000,0,CNY,示例买入

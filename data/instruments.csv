@@ -1,0 +1,4 @@
+id,type,symbol,name,currency,market,api_provider,api_symbol,manual_price,last_price,price_updated_at,price_source,note
+ins-aapl,stock,AAPL,Apple Inc.,USD,US,stooq,aapl.us,308.33,312.06,2026-05-29,stooq,美股示例
+ins-510300,fund,510300,沪深300ETF,CNY,CN,manual,510300,4.05,4.05,2026-05-30,manual,基金示例，第一版手动维护净值
+ins-btc,crypto,BTC,Bitcoin,CNY,GLOBAL,coingecko,bitcoin,513096,497537,2026-05-30,coingecko,加密货币示例

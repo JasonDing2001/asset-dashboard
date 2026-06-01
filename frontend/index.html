@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>个人资产看板</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">¥</span>
+          <div>
+            <strong>资产看板</strong>
+            <small>储蓄与投资整理</small>
+          </div>
+        </div>
+        <nav class="nav">
+          <button class="nav-item is-active" data-view="dashboard">资产看板</button>
+          <button class="nav-item" data-view="holdings">持仓管理</button>
+          <button class="nav-item" data-view="instruments">标的信息</button>
+          <button class="nav-item" data-view="trades">交易记录</button>
+          <button class="nav-item" data-view="bank">银行卡收支</button>
+          <button class="nav-item" data-view="data">导入导出</button>
+        </nav>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <h1 id="page-title">资产看板</h1>
+            <p id="page-subtitle">按月查看资产、收益和储蓄情况</p>
+          </div>
+          <div class="month-control">
+            <label for="active-month">整理月份</label>
+            <input id="active-month" type="month" />
+            <button class="primary" id="refresh-quotes" type="button">刷新行情</button>
+          </div>
+        </header>
+
+        <section id="view" class="view"></section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" hidden></div>
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

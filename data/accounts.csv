@@ -1,0 +1,6 @@
+id,name,type,currency,institution,note,sort
+acc-bank-main,主储蓄卡,bank,CNY,银行卡,日常现金和收支账户,1
+acc-provident,公积金账户,provident_fund,CNY,住房公积金,按月记录余额,2
+acc-broker-us,美股证券账户,brokerage,USD,证券账户,股票持仓账户,3
+acc-fund,基金账户,fund_account,CNY,基金平台,基金持仓账户,4
+acc-crypto,加密货币账户,crypto_wallet,CNY,钱包/交易所,加密货币持仓账户,5

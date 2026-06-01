@@ -1,0 +1,3 @@
+id,from_currency,to_currency,rate,updated_at,source,note
+fx-cny-cny,CNY,CNY,1,2026-05-27,manual,基准货币
+fx-usd-cny,USD,CNY,7.2,2026-05-27,manual,示例汇率，可自行调整

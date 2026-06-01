@@ -1,0 +1,12 @@
+# Runtime and local-only files
+.env
+.env.*
+*.log
+
+# Dependencies/build output if the project later adopts npm tooling
+node_modules/
+dist/
+build/
+
+# Local generated previews
+artifacts/
